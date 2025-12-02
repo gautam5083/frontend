@@ -1,0 +1,90 @@
+[
+  {
+    "id": "1",
+    "type": "Economy",
+    "title": "Ocean View",
+    "image": "../public/rooms-1.jpg",
+    "description": "Accusantium doloremque laudantium, totam rem aperiam beatae vitae.",
+    "adults": 2,
+    "size": "95 ft²",
+    "price": 49,
+    "photos": [
+      "../public/rooms-1.jpg",
+      "../public/rooms-1-photo-1.jpg",
+      "../public/rooms-1-photo-2.jpg"
+    ]
+  },
+  {
+    "id": "2",
+    "type": "Deluxe",
+    "title": "Mountain Retreat",
+    "image": "../public/rooms-2.jpg",
+    "description": "Dolorem ipsum quia dolor sit amet, consectetur adipiscing elit.",
+    "adults": 3,
+    "size": "120 ft²",
+    "price": 79,
+    "photos": [
+      "../public/rooms-2.jpg",
+      "../public/rooms-2-photo-1.jpg",
+      "../public/rooms-2-photo-2.jpg",
+      "../public/rooms-2-photo-3.jpg"
+    ]
+  },
+  {
+    "id": "3",
+    "type": "Suite",
+    "title": "City Skyline",
+    "image": "../public/rooms-3.jpg",
+    "description": "Ut enim ad minima veniam, quis nostrum exercitationem ullam.",
+    "adults": 4,
+    "size": "150 ft²",
+    "price": 129,
+    "photos": [
+      "../public/rooms-3.jpg",
+      "../public/rooms-3-photo-1.jpg"
+    ]
+  },
+  {
+    "id": "4",
+    "type": "Family",
+    "title": "Garden View",
+    "image": "../public/rooms-4.jpg",
+    "description": "Quis autem vel eum iure reprehenderit qui in ea voluptate velit.",
+    "adults": 5,
+    "size": "180 ft²",
+    "price": 159,
+    "photos": [
+      "../public/rooms-4.jpg",
+      "../public/rooms-4-photo-1.jpg"
+    ]
+  },
+  {
+    "id": "5",
+    "type": "Luxury",
+    "title": "Penthouse Suite",
+    "image": "../public/rooms-5.jpg",
+    "description": "At vero eos et accusamus et iusto odio dignissimos ducimus.",
+    "adults": 2,
+    "size": "200 ft²",
+    "price": 249,
+    "photos": [
+      "../public/rooms-5.jpg",
+      "../public/rooms-5-photo-1.jpg",
+      "../public/rooms-5-photo-2.jpg"
+    ]
+  },
+  {
+    "id": "6",
+    "type": "Presidential",
+    "title": "Royal Palace",
+    "image": "../public/rooms-6.jpg",
+    "description": "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "adults": 6,
+    "size": "300 ft²",
+    "price": 399,
+    "photos": [
+      "../public/rooms-6.jpg",
+      "../public/rooms-6-photo-1.jpg"
+    ]
+  }
+]
